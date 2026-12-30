@@ -76,7 +76,7 @@ This repository collects **34 Packet Tracer lab files** covering routing, switch
 
 ## How to open a lab
 
-1. Install Cisco Packet Tracer.
+1. Install Cisco Packet Tracer v8.2.2 .
 2. Download or clone this repository.
 3. Open any `.pkt` file in Packet Tracer and explore the topology and device configurations.
 
