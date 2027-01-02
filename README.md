@@ -47,7 +47,7 @@ This repository collects **34 Packet Tracer lab files** covering routing, switch
 | VLSM subnetting practice | [`vlsm-2.pkt`](03-addressing-and-services/vlsm-2.pkt) |
 | Telnet remote access | [`telnet.pkt`](03-addressing-and-services/telnet.pkt) |
 
-### Design & Projects (7)
+### Design & Projects (8)
 
 | Lab | File |
 |---|---|
@@ -58,6 +58,13 @@ This repository collects **34 Packet Tracer lab files** covering routing, switch
 | Onsite lab 2026 | [`onsite-2026.pkt`](04-design-and-projects/onsite-2026.pkt) |
 | Network model | [`model-1.pkt`](04-design-and-projects/model-1.pkt) |
 | Module group lab | [`module-group-2.pkt`](04-design-and-projects/module-group-2.pkt) |
+| Combined review lab (7 scenarios) | [`combined-review-lab.pkt`](04-design-and-projects/combined-review-lab.pkt) |
+
+#### Combined Review Lab
+
+One Packet Tracer file with 7 scenarios in a single workspace: VLSM with static routing, IPv6, VLANs with router-on-a-stick, EtherChannel (LACP) with trunking, RIP, OSPF, and an "AD in Action" experiment comparing static routes vs RIP administrative distance (including a floating static route), plus a serial link with clock rate. All pings verified working.
+
+![Combined review lab topology](04-design-and-projects/combined-review-lab.png)
 
 ### General Labs (10)
 
