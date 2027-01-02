@@ -8,13 +8,13 @@ One Cisco Packet Tracer file with **7 scenarios in a single workspace**, built a
 
 | # | Scenario | What it covers |
 |---|---|---|
-| 1 | VLSM + Static Routing | 192.168.50.0/24 split into /26, /27, /28 and /29 subnets across two routers, four switches and eight PCs |
+| 1 | VLSM + Static Routing | 192.168.50.0/24 split by department size: Classroom 60 hosts (/26), Teachers 20 (/27), Admin 10 (/28), Library 5 (/29), plus a /30 WAN link |
 | 2 | IPv6 | One router serving three 2001:DB8::/64 networks |
-| 3 | VLAN + Router-on-a-Stick | VLAN 10, 20 and 30 with 802.1Q subinterfaces and trunking |
+| 3 | VLAN + Router-on-a-Stick | VLAN 10 (HR), 20 (Sales) and 30 (IT) with 802.1Q subinterfaces; trunk allowed list restricted to 10,20,30 |
 | 4 | EtherChannel + VTP | Two switches linked with LACP (channel-group 1, mode active) over a trunk, with VTP (domain WE, server/client) distributing VLAN 10 (HR) and 20 (Sales) |
 | 5 | AD in Action — Static vs RIP | Administrative Distance experiment (details below), over a serial link with clock rate |
-| 6 | RIP | Two routers exchanging 192.168.1.0/24 and 192.168.2.0/24 |
-| 7 | OSPF | Two-router OSPF and a three-router OSPF triangle (Area 0) connecting 192.168.1.0/24 to 192.168.4.0/24 |
+| 6 | RIP | RIPv2 with no auto-summary, two routers exchanging 192.168.1.0/24 and 192.168.2.0/24 |
+| 7 | OSPF | Two-router OSPF, plus an OSPF Cost Manipulation triangle (Area 0, manual router-IDs, passive LAN interfaces) where `ip ospf cost 100` on the direct R1-R3 link forces traffic through R2 between 192.168.1.0/24 and 192.168.4.0/24 |
 
 ## AD in Action — Static vs RIP
 
