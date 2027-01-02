@@ -76,7 +76,7 @@ This repository collects **34 Packet Tracer lab files** covering routing, switch
 
 ### Combined Review Lab
 
-A single workspace with 7 scenarios — VLSM, IPv6, VLAN/router-on-a-stick, EtherChannel, RIP, OSPF, and an "AD in Action" static-vs-RIP experiment over a serial link. See the [combined-review-lab](combined-review-lab/) folder for the lab file, topology screenshot, and full write-up.
+A single workspace with 7 scenarios — VLSM, IPv6, VLAN/router-on-a-stick, EtherChannel + VTP, RIP, OSPF, and an "AD in Action" static-vs-RIP experiment over a serial link. See the [combined-review-lab](combined-review-lab/) folder for the lab file, topology screenshot, and full write-up.
 
 ## How to open a lab
 
